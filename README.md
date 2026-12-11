@@ -38,7 +38,6 @@ GitHub Repository • Branching Strategy • README.md
 ## Branching Strategy
 - main: Stable project code
 - feature-login: Login module
-- feature-dashboard: Dashboard module
-- feature-api: API development
+- feature-dashboard: Dashboard modul
 ## Project Status
 Initial project setup completed.
