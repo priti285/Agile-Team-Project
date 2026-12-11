@@ -10,7 +10,7 @@ Practical.
 It aims to manage student registration, attendance and examination records.
 ## Project Objectives
 - Maintain student information
-- Manage student attendance
+- Manage stu
 - Manage examination records
 
 
