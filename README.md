@@ -12,7 +12,7 @@ It aims to manage student registration, attendance and examination records.
 - Maintain student information
 - Manage student attendance
 - Manage examination records
-- Improve college administration
+
 
 AGILE SOFTWARE DEVELOPMENT PRACTICAL
 
